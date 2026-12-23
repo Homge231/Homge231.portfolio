@@ -9,7 +9,7 @@ Unity / C#, Android target. Final-year project.
 - Observer pattern
 - Object pooling, targeting 60 FPS on mid-range Android
 - Shop mechanics, wave managers, dual-currency system
-- Dowload at: homge.itch.io/have-bean-01
+- Download at: [homge.itch.io/have-bean-01](https://homge.itch.io/have-bean-01)
 ### NAENRA (ARENA.ENG) — multiplayer competitive typing / word game
 Three-month internship deliverable at Axon Active Vietnam (primary developer). Colyseus, Supabase, Render.
 - Core system: tiered power-ups, scoring formula, anti-cheat validation
