@@ -38,6 +38,14 @@ a{color:var(--acc);font-weight:600}
 .skills-group{margin-bottom:10px}
 .skills-group:last-child{margin-bottom:0}
 .skills-label{font-weight:600;font-size:.9rem;margin-right:6px}
+.gallery{display:grid;gap:10px;margin:14px 0 6px}
+.gallery.cols-3{grid-template-columns:repeat(3,1fr)}
+.gallery.cols-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:640px){.gallery.cols-3,.gallery.cols-2{grid-template-columns:1fr}}
+.shot{display:block;border:2px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg);text-decoration:none}
+.shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .2s ease}
+.shot:hover img{transform:scale(1.03)}
+.shot span{display:block;font-size:.75rem;color:var(--mut);padding:4px 8px;border-top:1.5px solid var(--line);background:var(--card);font-weight:600}
 </style>
 </head>
 <body>
@@ -82,6 +90,11 @@ a{color:var(--acc);font-weight:600}
 <li><strong>Anti-cheat &amp; cross-device UX:</strong> Server-side timer validation, scoring formula <code>((Base + ComboBonus) + flat_buff) * multiplier_buff</code>, and custom touch VirtualKeyboard for mobile/desktop play.</li>
 <li><strong>DevOps &amp; CI/CD:</strong> Custom domains (<a href="https://naenra.xyz" target="_blank" rel="noopener">naenra.xyz</a> / api.naenra.xyz) with DNS &amp; SSL/TLS; automated GitHub Actions deployment to Render on push to <code>main</code>.</li>
 </ul>
+<div class="gallery cols-3">
+<a class="shot" href="assets/naenra-lobby.jpg" target="_blank" rel="noopener"><img src="assets/naenra-lobby.jpg" alt="NAENRA lobby screen" loading="lazy"><span>Lobby &amp; Matchmaking</span></a>
+<a class="shot" href="assets/naenra-cores.jpg" target="_blank" rel="noopener"><img src="assets/naenra-cores.jpg" alt="NAENRA tactical support core selection" loading="lazy"><span>Tactical Support Cores</span></a>
+<a class="shot" href="assets/naenra-gameplay.jpg" target="_blank" rel="noopener"><img src="assets/naenra-gameplay.jpg" alt="NAENRA active typing round" loading="lazy"><span>Active Round Gameplay</span></a>
+</div>
 <div class="actions">
 <a class="btn" href="https://naenra.xyz" target="_blank" rel="noopener">Play Live</a>
 <a class="btn sec" href="https://github.com/Homge231/Naenra" target="_blank" rel="noopener">Source Code</a>
@@ -97,6 +110,10 @@ a{color:var(--acc);font-weight:600}
 <li><strong>Decoupled stat system:</strong> Dynamic stat modifier architecture supporting modular weapon upgrades, passive skill stacking, and scalable wave progression.</li>
 <li>Observer pattern for decoupled gameplay events, shop mechanics, wave managers, and dual-currency system.</li>
 </ul>
+<div class="gallery cols-2">
+<a class="shot" href="assets/have-bean-menu.jpg" target="_blank" rel="noopener"><img src="assets/have-bean-menu.jpg" alt="Have Bean main menu" loading="lazy"><span>Main Menu &amp; Character Select</span></a>
+<a class="shot" href="assets/have-bean-gameplay.png" target="_blank" rel="noopener"><img src="assets/have-bean-gameplay.png" alt="Have Bean Wave 1 gameplay" loading="lazy"><span>Wave 1 Gameplay</span></a>
+</div>
 <div class="actions">
 <a class="btn" href="https://homge.itch.io/have-bean-01" target="_blank" rel="noopener">Play on itch.io</a>
 <a class="btn sec" href="https://github.com/Homge/Brotato2" target="_blank" rel="noopener">Source Code</a>
