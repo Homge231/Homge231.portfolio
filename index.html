@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bao — Game Developer Portfolio</title>
+<title>Nguyen Hoang Gia Bao — Full-Stack Engineer &amp; Game Developer</title>
 <style>
 :root{--bg:#fbf7ef;--fg:#16120d;--mut:#5d554a;--card:#fff;--line:#16120d;--acc:#f26a2e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110c;--fg:#f5efe3;--mut:#b5ab9b;--card:#201a13;--line:#f5efe3;color-scheme:dark}}
@@ -12,19 +12,22 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
 main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
 h1{font-size:2.4rem;line-height:1.15;margin:0 0 8px}
-h2{font-size:1.3rem;margin:44px 0 14px;display:flex;align-items:center;gap:10px}
+h2{font-size:1.3rem;margin:40px 0 14px;display:flex;align-items:center;gap:10px}
 h2 span{background:var(--acc);color:#fff;border:2px solid var(--line);border-radius:6px;font-size:.8rem;padding:1px 8px}
 p{margin:0 0 12px}
 .mut{color:var(--mut)}
 .card{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:16px}
 .card h3{margin:0 0 4px;font-size:1.1rem}
 .tag{display:inline-block;font-size:.75rem;border:1.5px solid var(--line);border-radius:999px;padding:0 9px;margin:2px 4px 2px 0}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0 8px}
+.metric{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:12px 14px}
+.metric strong{display:block;font-size:1.25rem;color:var(--acc);line-height:1.2}
+.metric span{font-size:.85rem;color:var(--mut)}
 ul{margin:8px 0 0;padding-left:20px}
 li{margin-bottom:4px}
 a{color:var(--acc);font-weight:600}
-.todo{color:var(--mut);font-style:italic}
-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
 .theme-btn{background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;flex-shrink:0}
 .theme-btn:hover{background:var(--acc);color:#fff}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
@@ -32,6 +35,9 @@ header{display:flex;justify-content:space-between;align-items:flex-start;gap:16p
 .btn.sec{background:var(--card);color:var(--fg)}
 .btn:hover{opacity:.9}
 .contact-links{display:flex;flex-wrap:wrap;gap:16px}
+.skills-group{margin-bottom:10px}
+.skills-group:last-child{margin-bottom:0}
+.skills-label{font-weight:600;font-size:.9rem;margin-right:6px}
 </style>
 </head>
 <body>
@@ -39,49 +45,65 @@ header{display:flex;justify-content:space-between;align-items:flex-start;gap:16p
 <header>
 <div>
 <h1>Nguyen Hoang Gia Bao</h1>
-<p class="mut">Game developer · Unity / C# · Final-year Computer Science student, Greenwich University, Da Nang · Software Engineer intern, Axon Active Vietnam</p>
+<p class="mut">Full-Stack Software Engineer &amp; Game Developer · Greenwich University, Da Nang (GPA 3.2/4.0 · Expected Grad: Mar 2027) · VSTEP B2</p>
 </div>
 <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle theme">Theme</button>
 </header>
-<p>Focus: 2D top-down roguelite auto-shooters, mobile-performance architecture (Observer pattern, object pooling, entity management). Long-term direction: solo game development.</p>
+<p>Building production-grade real-time web apps, RESTful APIs, and 2D roguelite games with a focus on clean architecture, performance optimization, and reliable Agile delivery.</p>
 
-<h2><span>01</span> Builder</h2>
+<div class="metrics">
+<div class="metric"><strong>15+ APIs</strong><span>Production endpoints at Axon Active</span></div>
+<div class="metric"><strong>100% On-Time</strong><span>Delivery across 1-week Scrum sprints</span></div>
+<div class="metric"><strong>1,000+ Entities</strong><span>Stable 60 FPS via C# object pooling</span></div>
+</div>
+
+<h2><span>01</span> Experience</h2>
 
 <div class="card">
-<h3>Have Bean — 2D top-down roguelite auto-shooter</h3>
-<p class="mut">Final-year project · Unity / C# · Android target</p>
-<span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Android</span><span class="tag">Roguelite</span>
+<h3>Software Engineer Intern — Axon Active Vietnam</h3>
+<p class="mut">Feb 2026 – Aug 2026 · Da Nang, Viet Nam</p>
+<span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL (Supabase)</span><span class="tag">Scrum</span>
 <ul>
-<li>Dynamic stat calculator</li>
-<li>Observer pattern for decoupled events</li>
-<li>Object pooling, targeting 60 FPS on mid-range Android</li>
-<li>Shop mechanics, wave managers, dual-currency system</li>
-<li>Status: ~80% of technical functionality implemented</li>
+<li>Engineered and maintained <strong>15+ RESTful backend endpoints</strong> for core user authentication and session management.</li>
+<li>Implemented <strong>JWT validation with database-level <code>session_version</code> tracking</strong>, broadcasting real-time invalidations via Supabase Realtime to terminate stale logins and prevent hijacking.</li>
+<li>Collaborated in a Scrum team running 1-week sprints (daily standups, sprint reviews, peer code reviews) with <strong>100% on-time feature delivery</strong>.</li>
 </ul>
-<div class="actions">
-<a class="btn" href="https://homge.itch.io/have-bean-01" target="_blank" rel="noopener">Play on itch.io</a>
-</div>
 </div>
 
+<h2><span>02</span> Projects</h2>
+
 <div class="card">
-<h3>NAENRA (ARENA.ENG) — multiplayer competitive typing / word game</h3>
-<p class="mut">Three-month internship deliverable at Axon Active Vietnam · primary developer</p>
-<span class="tag">Colyseus</span><span class="tag">Supabase</span><span class="tag">Render</span><span class="tag">Multiplayer</span>
+<h3>NAENRA (ARENA.ENG) — Real-Time Multiplayer Typing Arena with AI</h3>
+<p class="mut">Live production web app · Primary developer</p>
+<span class="tag">Vue 3 (TS)</span><span class="tag">Node.js</span><span class="tag">Colyseus (WebSockets)</span><span class="tag">Supabase</span><span class="tag">Gemini SDK</span><span class="tag">Tailwind CSS</span>
 <ul>
-<li>Core system: tiered power-ups, scoring formula <code>((Base + ComboBonus) + flat_buff) * multiplier_buff</code>, anti-cheat validation</li>
-<li>Oracle Core with progressive hint reveal, capped at 60%</li>
-<li>Single active session per account via Supabase Realtime Broadcast</li>
-<li>Multiplayer infrastructure on Colyseus</li>
-<li>Auth: dual JWT + Supabase session, Google OAuth, email via Resend</li>
-<li>Deployed on Render with custom domains <a href="https://naenra.xyz" target="_blank" rel="noopener">naenra.xyz</a> and api.naenra.xyz</li>
-<li>Sprint tracking in Jira (5 sprints)</li>
+<li><strong>Real-time 1v1 networking:</strong> Matchmaking and synchronized rooms via Colyseus 0.17+ WebSockets with dynamic ELO pairing and a 4-round loop (12s fast race rounds).</li>
+<li><strong>AI &amp; streaming:</strong> Integrated Google Gemini 3.5 Flash for schema-validated question generation and real-time SSE chat streaming.</li>
+<li><strong>Anti-cheat &amp; cross-device UX:</strong> Server-side timer validation, scoring formula <code>((Base + ComboBonus) + flat_buff) * multiplier_buff</code>, and custom touch VirtualKeyboard for mobile/desktop play.</li>
+<li><strong>DevOps &amp; CI/CD:</strong> Custom domains (<a href="https://naenra.xyz" target="_blank" rel="noopener">naenra.xyz</a> / api.naenra.xyz) with DNS &amp; SSL/TLS; automated GitHub Actions deployment to Render on push to <code>main</code>.</li>
 </ul>
 <div class="actions">
 <a class="btn" href="https://naenra.xyz" target="_blank" rel="noopener">Play Live</a>
+<a class="btn sec" href="https://github.com/Homge231/Naenra" target="_blank" rel="noopener">Source Code</a>
 </div>
 </div>
 
-<h2><span>02</span> Product &amp; Documentation</h2>
+<div class="card">
+<h3>Have Bean — 2D Top-Down Roguelike Survival Game</h3>
+<p class="mut">Final-year project · Unity 2022 LTS / C# · Android target</p>
+<span class="tag">Unity 2022 LTS</span><span class="tag">C#</span><span class="tag">Android</span><span class="tag">Object Pooling</span><span class="tag">Roguelite</span>
+<ul>
+<li><strong>Performance &amp; object pooling:</strong> Pre-allocated projectile and enemy pools in C#, eliminating GC spikes to sustain a <strong>stable 60 FPS with 1,000+ active entities</strong>.</li>
+<li><strong>Decoupled stat system:</strong> Dynamic stat modifier architecture supporting modular weapon upgrades, passive skill stacking, and scalable wave progression.</li>
+<li>Observer pattern for decoupled gameplay events, shop mechanics, wave managers, and dual-currency system.</li>
+</ul>
+<div class="actions">
+<a class="btn" href="https://homge.itch.io/have-bean-01" target="_blank" rel="noopener">Play on itch.io</a>
+<a class="btn sec" href="https://github.com/Homge/Brotato2" target="_blank" rel="noopener">Source Code</a>
+</div>
+</div>
+
+<h2><span>03</span> Product &amp; Documentation</h2>
 
 <div class="card">
 <h3>Design &amp; systems documentation</h3>
@@ -93,12 +115,14 @@ header{display:flex;justify-content:space-between;align-items:flex-start;gap:16p
 </ul>
 </div>
 
-<h2><span>03</span> Skills</h2>
+<h2><span>04</span> Skills</h2>
 <div class="card">
-<span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Design patterns</span><span class="tag">Object pooling</span><span class="tag">Mobile optimization</span><span class="tag">Node.js multiplayer (Colyseus)</span><span class="tag">Supabase</span><span class="tag">Jira / Sprints</span>
+<div class="skills-group"><span class="skills-label">Languages:</span><span class="tag">TypeScript</span><span class="tag">JavaScript (ES6+)</span><span class="tag">C#</span><span class="tag">Python</span><span class="tag">SQL</span></div>
+<div class="skills-group"><span class="skills-label">Web &amp; APIs:</span><span class="tag">Vue 3</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST</span><span class="tag">WebSockets (Colyseus)</span><span class="tag">Tailwind CSS</span></div>
+<div class="skills-group"><span class="skills-label">Data, Game &amp; Tools:</span><span class="tag">PostgreSQL (Supabase)</span><span class="tag">Unity 2022 LTS</span><span class="tag">Git/GitHub Actions</span><span class="tag">Render</span><span class="tag">Jira / Scrum</span></div>
 </div>
 
-<h2><span>04</span> Contact</h2>
+<h2><span>05</span> Contact</h2>
 <div class="card">
 <div class="contact-links">
 <a href="mailto:giabao.0411.04@gmail.com">giabao.0411.04@gmail.com</a>
